@@ -18,7 +18,7 @@ This repository serves three things at `https://qsmxt.github.io/`:
 | [QSM.rs](https://astewartau.github.io/QSM.rs/) | engine — the Rust reconstruction library | `astewartau/QSM.rs` |
 | [QSMxT Recon](https://qsmxt.github.io/recon/) | scanner — the pipeline as an OpenRecon app | `recon/` (this repo) |
 | [QSMxT](https://qsmxt.github.io/QSMxT/) | pipeline — BIDS-native CLI + TUI | `QSMxT/QSMxT` |
-| [QSMbly](https://qsmbly.neurodesk.org/) | browser — the pipeline in WebAssembly | `astewartau/qsmbly` |
+| [QSMbly](https://astewartau.github.io/qsmbly/) | browser — the pipeline in WebAssembly | `astewartau/qsmbly` |
 | [QSM-CI](https://qsmxt.github.io/QSM-CI/) | benchmark — open reconstruction leaderboard | `QSMxT/QSM-CI` |
 
 ## The ecosystem bar
