@@ -34,7 +34,7 @@
 
   // NOTE: if/when astewartau/QSM.rs is transferred to the QSMxT org, update its
   // `url` to https://qsmxt.github.io/QSM.rs/ (GitHub Pages URLs do not redirect
-  // after a repo transfer). QSMbly keeps its neurodesk.org domain either way.
+  // after a repo transfer). QSMbly is served from astewartau.github.io/qsmbly/.
   var HUB = LOCAL ? "/" : "https://qsmxt.github.io/";
   var PROJECTS = [
     { id: "rs",  name: "QSM.rs", role: "engine",    color: "#f97316",
@@ -44,7 +44,7 @@
     { id: "xt",  name: "QSMxT",  role: "pipeline",   color: "#a855f7",
       url: LOCAL ? "/QSMxT/"   : "https://qsmxt.github.io/QSMxT/" },
     { id: "bly", name: "QSMbly", role: "browser",    color: "#3b82f6",
-      url: LOCAL ? "/qsmbly/"  : "https://qsmbly.neurodesk.org/" },
+      url: LOCAL ? "/qsmbly/"  : "https://astewartau.github.io/qsmbly/" },
     { id: "ci",  name: "QSM-CI", role: "benchmark",  color: "#10b981",
       url: LOCAL ? "/QSM-CI/"  : "https://qsmxt.github.io/QSM-CI/" },
   ];
